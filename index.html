@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Opay UI Remake</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <script src="tailwind.js"></script>
+    </head>
+    <body class="bg-zinc-950 flex flex-col h-screen">
+        <nav class="mb-4 top-0 sticky backdrop-filter backdrop-blur-xl">
+            <ul class="flex items-center justify-between py-4 px-4">
+                <li class="text-3xl font-semibold text-white">Opay</li>
+                <li><img src="user.jpg" alt="user" class="w-12 h-12 object-cover rounded-full"></li>
+            </ul>
+        </nav>
+        <div class="flex justify-between items-center text-white rounded-xl border border-neutral-600 mx-6 p-2 bg-zinc-900">
+            <div class="flex flex-col gap-4">
+                <p class="text-sm">Available Balance</p>
+                <p class="text-2xl">$ 50,000.00</p>
+            </div>
+            <div class="flex flex-col gap-4">
+                <p class="text-sm">Transaction History</p>
+                <button class="bg-green-600 px-1 py-1 rounded-full text-sm">Add Money +</button>
+            </div>
+        </div>
+
+        <div class="flex justify-center items-center gap-4 mt-6 mx-6">
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M240-170Q136-197 68-282T0-480q0-113 68-198t172-112v84q-71 24-115.5 86T80-480q0 78 44.5 140T240-254v84Zm320 10q-133 0-226.5-93.5T240-480q0-133 93.5-226.5T560-800q66 0 124 25t102 69l-56 56q-33-33-76.5-51.5T560-720q-100 0-170 70t-70 170q0 100 70 170t170 70q50 0 93.5-18.5T730-310l56 56q-44 44-102 69t-124 25Zm240-160-56-56 64-64H520v-80h288l-64-64 56-56 160 160-160 160Z"/></svg>
+                <p class="text-white text-xs">Transfer</p>
+            </div>
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M444-200h70v-50q50-9 86-39t36-89q0-42-24-77t-96-61q-60-20-83-35t-23-41q0-26 18.5-41t53.5-15q32 0 50 15.5t26 38.5l64-26q-11-35-40.5-61T516-710v-50h-70v50q-50 11-78 44t-28 74q0 47 27.5 76t86.5 50q63 23 87.5 41t24.5 47q0 33-23.5 48.5T486-314q-33 0-58.5-20.5T390-396l-66 26q14 48 43.5 77.5T444-252v52Zm36 120q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                <p class="text-white text-xs">Pay</p>
+            </div>
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M480-520q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM200-400q-33 0-56.5-23.5T120-480v-320q0-33 23.5-56.5T200-880h560q33 0 56.5 23.5T840-800v320q0 33-23.5 56.5T760-400H200Zm80-80h400q0-33 23.5-56.5T760-560v-160q-33 0-56.5-23.5T680-800H280q0 33-23.5 56.5T200-720v160q33 0 56.5 23.5T280-480Zm-80 0v-320 320ZM480-80l160-160-56-56-64 64v-128h-80v128l-64-64-56 56L480-80Z"/></svg>
+                <p class="text-white text-xs">Withdraw</p>
+            </div>
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M336-120q-91 0-153.5-62.5T120-336q0-38 13-74t37-65l142-171-97-194h530l-97 194 142 171q24 29 37 65t13 74q0 91-63 153.5T624-120H336Zm144-200q-33 0-56.5-23.5T400-400q0-33 23.5-56.5T480-480q33 0 56.5 23.5T560-400q0 33-23.5 56.5T480-320Zm-95-360h190l40-80H345l40 80Zm-49 480h288q57 0 96.5-39.5T760-336q0-24-8.5-46.5T728-423L581-600H380L232-424q-15 18-23.5 41t-8.5 47q0 57 39.5 96.5T336-200Z"/></svg>
+                <p class="text-white text-xs">Top Up</p>
+            </div>
+        </div>
+
+        <div class="flex justify-between gap-4 items-center text-white rounded-xl border border-neutral-600 mx-7 p-3 bg-zinc-900 mt-6">
+            <div class="bg-green-900 p-1 rounded-xl"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M640-440v-80h160v80H640Zm48 280-128-96 48-64 128 96-48 64Zm-80-480-48-64 128-96 48 64-128 96ZM120-360v-240h160l200-200v640L280-360H120Zm280-246-86 86H200v80h114l86 86v-252ZM300-480Z"/></svg></div>
+            <div class="flex flex-col gap-1 ">
+                <p class="text-white text-sm">Track your spending</p>
+                <p class="text-xs">Get insights on your finances with Opay's budget planner</p>
+            </div>
+        </div>
+
+        <div class="flex justify-center items-center gap-4 mt-6 mx-6">
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="m422-232 207-248H469l29-227-185 267h139l-30 208ZM320-80l40-280H160l360-520h80l-40 320h240L400-80h-80Zm151-390Z"/></svg>
+                <p class="text-white text-xs">Electricity</p>
+            </div>
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M234-276q51-39 114-61.5T480-360q69 0 132 22.5T726-276q35-41 54.5-93T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 59 19.5 111t54.5 93Zm246-164q-59 0-99.5-40.5T340-580q0-59 40.5-99.5T480-720q59 0 99.5 40.5T620-580q0 59-40.5 99.5T480-440Zm0 360q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q53 0 100-15.5t86-44.5q-39-29-86-44.5T480-280q-53 0-100 15.5T294-220q39 29 86 44.5T480-160Zm0-360q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm0-60Zm0 360Z"/></svg>
+                <p class="text-white text-xs">Invitation</p>
+            </div>
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M480-520q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM200-400q-33 0-56.5-23.5T120-480v-320q0-33 23.5-56.5T200-880h560q33 0 56.5 23.5T840-800v320q0 33-23.5 56.5T760-400H200Zm80-80h400q0-33 23.5-56.5T760-560v-160q-33 0-56.5-23.5T680-800H280q0 33-23.5 56.5T200-720v160q33 0 56.5 23.5T280-480Zm-80 0v-320 320ZM480-80l160-160-56-56-64 64v-128h-80v128l-64-64-56 56L480-80Z"/></svg>
+                <p class="text-white text-xs">Airtime</p>
+            </div>
+            <div class="flex flex-col items-center gap-1 justify-center rounded-xl border-neutral-500 border bg-zinc-800 w-20 h-20">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="#228B22"><path d="M360-160q-19 0-36-8.5T296-192L80-480l216-288q11-15 28-23.5t36-8.5h440q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H360ZM180-480l180 240h440v-480H360L180-480Zm220 40q17 0 28.5-11.5T440-480q0-17-11.5-28.5T400-520q-17 0-28.5 11.5T360-480q0 17 11.5 28.5T400-440Zm140 0q17 0 28.5-11.5T580-480q0-17-11.5-28.5T540-520q-17 0-28.5 11.5T500-480q0 17 11.5 28.5T540-440Zm140 0q17 0 28.5-11.5T720-480q0-17-11.5-28.5T680-520q-17 0-28.5 11.5T640-480q0 17 11.5 28.5T680-440Zm-100-40Z"/></svg>
+                <p class="text-white text-xs">More</p>
+            </div>
+        </div>
+
+        <div class="flex justify-center gap-7 items-center text-white rounded-xl border border-neutral-600 mx-6 p-2 bg-zinc-900 mt-6">
+            <svg xmlns="http://www.w3.org/2000/svg" height="35px" viewBox="0 -960 960 960" width="35px" fill="#228B22"><path d="M640-520q17 0 28.5-11.5T680-560q0-17-11.5-28.5T640-600q-17 0-28.5 11.5T600-560q0 17 11.5 28.5T640-520Zm-320-80h200v-80H320v80ZM180-120q-34-114-67-227.5T80-580q0-92 64-156t156-64h200q29-38 70.5-59t89.5-21q25 0 42.5 17.5T720-820q0 6-1.5 12t-3.5 11q-4 11-7.5 22.5T702-751l91 91h87v279l-113 37-67 224H480v-80h-80v80H180Zm60-80h80v-80h240v80h80l62-206 98-33v-141h-40L620-720q0-20 2.5-38.5T630-796q-29 8-51 27.5T547-720H300q-58 0-99 41t-41 99q0 98 27 191.5T240-200Zm240-298Z"/></svg>
+            <div class="flex flex-col">
+                <p>Savings Account</p>
+                <div class="flex gap-2 items-center">
+                    <p>$ 20,000.00</p>
+                    <p class="text-xs text-neutral-100">Balance</p>
+                </div>
+            </div>
+            <button class="py-1 px-8 bg-green-900 rounded-full">View</button>
+        </div>
+
+        <div class="flex justify-center gap-7 items-center text-white rounded-xl border border-neutral-600 mx-6 p-2 bg-zinc-900 mt-6">
+            <svg xmlns="http://www.w3.org/2000/svg" height="35px" viewBox="0 -960 960 960" width="35px" fill="#228B22"><path d="M336-120q-91 0-153.5-62.5T120-336q0-38 13-74t37-65l142-171-97-194h530l-97 194 142 171q24 29 37 65t13 74q0 91-63 153.5T624-120H336Zm144-200q-33 0-56.5-23.5T400-400q0-33 23.5-56.5T480-480q33 0 56.5 23.5T560-400q0 33-23.5 56.5T480-320Zm-95-360h190l40-80H345l40 80Zm-49 480h288q57 0 96.5-39.5T760-336q0-24-8.5-46.5T728-423L581-600H380L232-424q-15 18-23.5 41t-8.5 47q0 57 39.5 96.5T336-200Z"/></svg>
+            <div class="flex flex-col gap-0">
+                <p>OWealth</p>
+                <div class="flex gap-2 items-center">
+                    <p>$ 5,000.00</p>
+                    <p class="text-xs text-neutral-100">Balance</p>
+                </div>
+            </div>
+            <button class="py-1 px-8 bg-green-900 rounded-full">View</button>
+        </div>
+
+        <div class="flex justify-center gap-7 items-center text-white rounded-xl border border-neutral-600 mx-6 p-2 bg-zinc-900 mt-6">
+            <svg xmlns="http://www.w3.org/2000/svg" height="35px" viewBox="0 -960 960 960" width="35px" fill="#228B22"><path d="M336-120q-91 0-153.5-62.5T120-336q0-38 13-74t37-65l142-171-97-194h530l-97 194 142 171q24 29 37 65t13 74q0 91-63 153.5T624-120H336Zm144-200q-33 0-56.5-23.5T400-400q0-33 23.5-56.5T480-480q33 0 56.5 23.5T560-400q0 33-23.5 56.5T480-320Zm-95-360h190l40-80H345l40 80Zm-49 480h288q57 0 96.5-39.5T760-336q0-24-8.5-46.5T728-423L581-600H380L232-424q-15 18-23.5 41t-8.5 47q0 57 39.5 96.5T336-200Z"/></svg>
+            <div class="flex flex-col gap-0">
+                <p>Target (Duplex)</p>
+                <div class="flex gap-2 items-center">
+                    <p>$ 25,000.00</p>
+                    <p class="text-xs text-neutral-100">Balance</p>
+                </div>
+            </div>
+            <button class="py-1 px-8 bg-green-900 rounded-full">View</button>
+        </div>
+
+        <div class="flex justify-center gap-7 items-center text-white rounded-xl border border-neutral-600 mx-6 p-2 bg-zinc-900 mt-6">
+            <svg xmlns="http://www.w3.org/2000/svg" height="35px" viewBox="0 -960 960 960" width="35px" fill="#228B22"><path d="M336-120q-91 0-153.5-62.5T120-336q0-38 13-74t37-65l142-171-97-194h530l-97 194 142 171q24 29 37 65t13 74q0 91-63 153.5T624-120H336Zm144-200q-33 0-56.5-23.5T400-400q0-33 23.5-56.5T480-480q33 0 56.5 23.5T560-400q0 33-23.5 56.5T480-320Zm-95-360h190l40-80H345l40 80Zm-49 480h288q57 0 96.5-39.5T760-336q0-24-8.5-46.5T728-423L581-600H380L232-424q-15 18-23.5 41t-8.5 47q0 57 39.5 96.5T336-200Z"/></svg>
+            <div class="flex flex-col gap-0">
+                <p>Bali Vacation</p>
+                <div class="flex gap-2 items-center">
+                    <p>$ 12,000.00</p>
+                    <p class="text-xs text-neutral-100">Balance</p>
+                </div>
+            </div>
+            <button class="py-1 px-8 bg-green-900 rounded-full">View</button>
+        </div>
+
+        <footer class="text-sm text-white text-center mt-10"><a href="github.com/iniidara" target="_blank">&copy; 2025 Iniidara Isaiah</a></footer>
+    </body>
+</html>
